@@ -1,0 +1,1 @@
+"""InternshipPilot application package."""
